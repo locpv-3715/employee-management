@@ -124,12 +124,30 @@ The server will start at `http://localhost:8080`.
 The project follows a **layered architecture** pattern:
 
 ```
-Handler → Service → Repository → JSON File
+Handler → Service → Repository → Storage (JSON File)
 ```
 
 - **Handler:** Parses HTTP requests and writes responses
 - **Service:** Contains business logic and validation
 - **Repository:** Handles data persistence (read/write JSON files)
+
+## 🗄️ Storage Layer
+
+Data is persisted using **JSON files** stored in the `data/` directory:
+
+| File                          | Description                        |
+|-------------------------------|------------------------------------|
+| `data/employees.json`         | Stores all employee records        |
+| `data/departments.json`       | Stores all department records      |
+| `data/exported_employees.csv` | Generated when exporting employees |
+
+### How it works
+
+- On every **read**, the repository loads and parses the JSON file from disk.
+- On every **write** (create/update/delete), the repository serializes the updated data and overwrites the JSON file.
+- Each record is identified by a **UUID** generated via `github.com/google/uuid`.
+
+> **Note:** This file-based approach is used for simplicity and learning purposes. In a production environment, it should be replaced with a proper database (e.g., PostgreSQL, MySQL).
 
 ## 🔧 Middleware
 
