@@ -1,0 +1,22 @@
+[
+  {
+    "id": "dept-001",
+    "name": "Engineering"
+  },
+  {
+    "id": "dept-002",
+    "name": "Marketing"
+  },
+  {
+    "id": "dept-003",
+    "name": "Human Resources"
+  },
+  {
+    "id": "dept-004",
+    "name": "Finance"
+  },
+  {
+    "id": "dept-005",
+    "name": "Product"
+  }
+]

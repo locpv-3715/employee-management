@@ -1,0 +1,58 @@
+[
+  {
+    "id": "0600ca73-cffd-42d4-bd2c-d88d34a9b7d2",
+    "name": "Nguyen Van A",
+    "position": "Backend Developer",
+    "salary": 2500,
+    "department_id": "dept-001"
+  },
+  {
+    "id": "1a2b3c4d-1111-2222-3333-4a5b6c7d8e9f",
+    "name": "Tran Thi B",
+    "position": "Frontend Developer",
+    "salary": 2200,
+    "department_id": "dept-001"
+  },
+  {
+    "id": "2b3c4d5e-2222-3333-4444-5b6c7d8e9f0a",
+    "name": "Le Van C",
+    "position": "Marketing Manager",
+    "salary": 3000,
+    "department_id": "dept-002"
+  },
+  {
+    "id": "3c4d5e6f-3333-4444-5555-6c7d8e9f0a1b",
+    "name": "Pham Thi D",
+    "position": "HR Specialist",
+    "salary": 1800,
+    "department_id": "dept-003"
+  },
+  {
+    "id": "4d5e6f7a-4444-5555-6666-7d8e9f0a1b2c",
+    "name": "Hoang Van E",
+    "position": "Financial Analyst",
+    "salary": 2800,
+    "department_id": "dept-004"
+  },
+  {
+    "id": "5e6f7a8b-5555-6666-7777-8e9f0a1b2c3d",
+    "name": "Vo Thi F",
+    "position": "Product Manager",
+    "salary": 3500,
+    "department_id": "dept-005"
+  },
+  {
+    "id": "6f7a8b9c-6666-7777-8888-9f0a1b2c3d4e",
+    "name": "Dang Van G",
+    "position": "DevOps Engineer",
+    "salary": 2700,
+    "department_id": "dept-001"
+  },
+  {
+    "id": "7a8b9c0d-7777-8888-9999-0a1b2c3d4e5f",
+    "name": "Bui Thi H",
+    "position": "Content Writer",
+    "salary": 1600,
+    "department_id": "dept-002"
+  }
+]
