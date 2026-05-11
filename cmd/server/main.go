@@ -67,6 +67,7 @@ func main() {
 	})
 
 	var handler http.Handler = mux
+	handler = middlewares.BasicAuthMiddleware(handler)
 	handler = middlewares.RecoverMiddleware(handler)
 	handler = middlewares.LoggingMiddleware(handler)
 

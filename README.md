@@ -153,6 +153,21 @@ Data is persisted using **JSON files** stored in the `data/` directory:
 
 - **LoggingMiddleware:** Logs each incoming request with method, path, and response time
 - **RecoverMiddleware:** Recovers from panics and returns a 500 error response
+- **BasicAuthMiddleware:** Validates `Authorization: Basic <base64>` header against hardcoded users
+
+### Basic Auth – Hardcoded Users
+
+| Username | Password   |
+|----------|------------|
+| `admin`  | `admin123` |
+| `user`   | `user123`  |
+
+**Example request:**
+```bash
+curl -u admin:admin123 http://localhost:8080/employees
+```
+
+> All endpoints require Basic Authentication. Requests without valid credentials will receive a `401 Unauthorized` response.
 
 ## 📄 License
 
